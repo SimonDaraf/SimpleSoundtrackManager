@@ -1,5 +1,6 @@
 # SimpleSoundtrackManager
-The automated soundtrack system allows a user to seamlessly transition between audiotracks.
+The Simple Soundtrack Manager allows one to create and organize multiple audio sessions.
+Fine control over loop regions, transition time and volume enables smooth blending between tracks.
 The primary focus of this application is to be used during roleplaying/tabletop games, or other live events where control over background audio is desired.
 
 ## Latest Version
